@@ -1,6 +1,6 @@
 # Database Design 
 
-Five tables:
+Five tables:   
 1) tbl_BuyTrades  
 2) tbl_SellTrades  
 3) tbl_StockSymbols   
