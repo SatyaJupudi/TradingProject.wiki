@@ -1,12 +1,12 @@
 # Database Design 
 
 Five tables:
-1 tbl_BuyTrades
-2 tbl_SellTrades
-3 tbl_StockSymbols
-4 tbl_SubscribedStocks
-5 tbl_MarketData
-6 tbl_MovingAverages
+1tbl_BuyTrades
+2tbl_SellTrades
+3tbl_StockSymbols
+4tbl_SubscribedStocks
+5tbl_MarketData
+6tbl_MovingAverages
 
 ## Columns and description
 
