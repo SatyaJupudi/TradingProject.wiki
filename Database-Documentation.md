@@ -2,11 +2,11 @@
 
 Five tables:
 1tbl_BuyTrades
-2tbl_SellTrades
-3tbl_StockSymbols
-4tbl_SubscribedStocks
-5tbl_MarketData
-6tbl_MovingAverages
+1tbl_SellTrades
+1tbl_StockSymbols
+1tbl_SubscribedStocks
+1tbl_MarketData
+1tbl_MovingAverages
 
 ## Columns and description
 
