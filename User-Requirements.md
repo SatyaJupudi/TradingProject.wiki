@@ -1,4 +1,4 @@
-**# User Requirements**
+# User Requirements
 
 **- Monitor live market data**
 Database connection that takes in feed data and stores it in a MySQL database.
@@ -21,7 +21,7 @@ Ability to start strategy fresh or continue using stale data.
 Display current profit/loss
 
 
-**# Technical Requirements**
+# Technical Requirements
 
 **User interface**
 HTML webpage with Java and JavaScript functionality.
