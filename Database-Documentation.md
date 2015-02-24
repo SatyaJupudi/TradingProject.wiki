@@ -1,12 +1,10 @@
 # Database Design 
 
 Six tables:   
-1) tbl_BuyTrades  
-2) tbl_SellTrades  
-3) tbl_StockSymbols   
-4) tbl_SubscribedStocks   
-5) tbl_MarketData   
-6) tbl_MovingAverages   
+1) BuyTrades  
+2) StockSymbols   
+3) SubscribedStocks 
+4) MovingAverages   
 
 ## Columns and description
 
@@ -42,12 +40,6 @@ This table stores the list of stocks that are subscribed with there bid, ask and
 - bid (varchar)
 - ask (varchar)
 - ts (timestamp)
-
-### MarketData
-This table stores the market data for the subscribed stocks. This table contains:
-- bid (varchar)
-- ask (varchar)
-- fk_symbolname (varchar foreign key)
 
 ### MovingAverages
 This table stores the short and long moving averages from the algo. This table contains:
