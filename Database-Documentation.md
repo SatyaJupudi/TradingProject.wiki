@@ -11,9 +11,9 @@ Six tables:
 ### Trades
 This table is saves the information of a buy trade. This table contains:
 - symbol (varchar)
-- tradetype (varchar)
+- trade_type (varchar)
 - price (varchar)
-- num_stock_purchased (varchar)
+- num_stock_traded (varchar)
 
 ### StockSymbols
 This table stores the symbols and corresponding company names that can be traded on the London Stock Exchange. This table contains:
