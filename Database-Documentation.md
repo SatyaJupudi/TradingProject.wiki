@@ -4,7 +4,7 @@ Five tables:
 1) Trades  
 2) StockSymbols   
 3) SubscribedStocks    
-4) MovingAverages 
+4) MovingAverages    
 5) Profit  
 
 ## Columns and description
